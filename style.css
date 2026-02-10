@@ -1,0 +1,356 @@
+ * {
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: black;
+        }
+
+        .main {
+            background-image: url("Assets/image/the_netflix_login_background__canada__2024___by_logofeveryt_dh0w8qv-pre.jpg");
+            height: 70vh;
+            background-size: max(1200px, 100vw);
+            background-repeat: no-repeat;
+            position: relative;
+            /* opacity: 0.44; */
+        }
+
+        .main .box {
+            height: 70vh;
+            width: 100%;
+            color: white;
+            font-size: 40px;
+            text-align: center;
+            opacity: 0.74;
+            background-color: black;
+            position: absolute;
+            top: 0;
+
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin: auto;
+            max-width: 80vw;
+            height: 100px;
+            position: relative;
+            z-index: 10;
+        }
+
+        nav img {
+            cursor: pointer;
+            height: 40px;
+            z-index: 10;
+        }
+
+        nav button {
+            background-color: black;
+            color: white;
+            border: 1px solid white;
+            padding: 5px 16px;
+            margin-left: 10px;
+            cursor: pointer;
+            font-size: 14px;
+            border-radius: 4px;
+            z-index: 10;
+        }
+       #btn ul select{
+        display: none;
+       }
+
+        .hero {
+            color: white;
+            text-align: center;
+            position: relative;
+            z-index: 10;
+            margin-bottom: 50px;
+        }
+
+        .hero h1 {
+            font-size: 50px;
+            color: white;
+            text-align: center;
+            margin-top: 50px;
+            margin-left: auto;
+            margin-right: auto;
+            z-index: 10;
+            font-weight: bold;
+
+        }
+
+        .hero p {
+            font-size: 20px;
+            margin-top: 20px;
+            z-index: 10;
+        }
+
+        .Fill-input {
+            margin-top: 20px;
+            z-index: 10;
+        }
+
+        .Fill-input input {
+            padding: 10px;
+            width: 300px;
+            font-size: 16px;
+            border: none;
+            border-radius: 4px;
+            background: transparent;
+            color: white;
+            /* z-index: 10; */
+            border: 2px solid gray;
+
+        }
+
+        .Fill-input button {
+            padding: 10px 20px;
+            border-radius: 6px;
+            font-size: 16px;
+            border: none;
+            cursor: pointer;
+            margin-left: 10px;
+            background-color: red;
+            color: white;
+        }
+
+        .sepration {
+            height: 10px;
+            background-color: gray;
+
+        }
+
+        /* section  */
+        .first {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 40px;
+            margin-top: 30px;
+            margin-bottom: 30px;
+        }
+
+        .boxes {
+            height: 300px;
+            width: 200px;
+            border: 2px solid white;
+        }
+
+        .boxes img {
+            height: 100%;
+            width: 100%;
+        }
+
+        .section {
+            margin: auto;
+            max-width: 80vw;
+
+        }
+
+        .section h1 {
+            margin-top: 30px;
+            font-size: 30px;
+            font-weight: bold;
+        }
+
+        .content-box {
+            height: 300px;
+            width: 280px;
+            border-radius: 30px;
+            border: 2px solid white;
+            background-color: rgb(39, 3, 49);
+        }
+
+        .content-box h2 {
+            color: white;
+            margin: 5px 5px 10px 10px;
+            padding: 13px;
+            font-family: sans-serif;
+
+        }
+
+        .content-box p {
+            font-family: sans-serif;
+            font-size: 16px;
+            color: gray;
+            font-weight: bold;
+            margin-top: 5px;
+            padding: 13px;
+        }
+
+        .Questions {
+            /* margin-top: 30px; */
+            padding: 20px;
+            color: white;
+            background-color: rgb(73, 67, 67);
+            width: 80vw;
+            border: 2px solid white;
+            margin: auto;
+            margin-bottom: 20px;
+
+
+        }
+
+        .answer {
+            display: none;
+        }
+
+        span.Show {
+            float: right;
+            font-size: 24px;
+            cursor: pointer;
+        }
+
+        .section3 {
+            text-align: center;
+            color: white;
+            margin-top: 80px;
+            margin-bottom: 30px;
+        }
+
+        .section3 p {
+            font-size: 20px;
+        }
+
+        .section3 .Fill-input input {
+            width: 600px;
+            height: 30px;
+        }
+
+        .section3 .Fill-input button {
+            height: 53px;
+        }
+
+        .third {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            align-items: center;
+            margin: auto;
+            gap: 30px;
+            width: 50vw;
+            margin-top: 30px;
+            margin-bottom: 50px;
+            /* box-shadow: 0px 0px 10px 0px gray; */
+        }
+
+        .boxes:hover {
+            cursor: pointer;
+            transform: scale(1.05);
+            transition: all 0.3s ease-in-out;
+            padding: 2px;
+        }
+
+        .content-box:hover {
+            cursor: pointer;
+            transform: scale(1.05);
+            transition: all 0.3s ease-in-out;
+            padding: 2px;
+        }
+
+        .Questions:hover {
+            background-color: rgb(100, 94, 94);
+            transition: all 0.3s ease-in-out;
+
+        }
+        @media screen and (max-width: 768px) {
+            .first {
+                flex-direction: column;
+                gap: 20px;
+            }
+
+            .boxes {
+                width: 90%;
+                height: auto;
+            }
+
+            .content-box {
+                width: 90%;
+                height: auto;
+            }
+
+            .section3 .Fill-input input {
+                width: 90%;
+            }
+
+            .third {
+                width: 90%;
+                gap: 15px;
+            }
+
+            
+        }
+        @media screen and (max-width: 768px) {
+            .hero h1 {
+                font-size: 30px;
+                margin-top: 50px;
+            }
+
+            .hero p {
+                font-size: 16px;
+            }
+
+            .Fill-input input {
+                width: 200px;
+            }   
+
+            
+        }
+        @media screen and (max-width: 768px) 
+        {
+            .section3 .Fill-input button {
+                height: 40px;
+                font-size: 14px;
+            }  
+        }
+        @media screen and (max-width: 480px) 
+        {
+            .hero h1 {
+                font-size: 24px;
+                margin-top: 30px;
+            }
+
+            .hero p {
+                font-size: 14px;
+            }
+
+            .Fill-input input {
+                width: 150px;
+            }   
+            
+        }
+        @media screen and (max-width: 480px) 
+        {
+            .section3 .Fill-input button {
+                height: 35px;
+                font-size: 12px;
+            }
+            
+        }
+        @media screen and (max-width: 360px) 
+        {
+            .hero h1 {
+                font-size: 20px;
+                margin-top: 20px;
+            }
+
+            .hero p {
+                font-size: 12px;
+            }
+
+            .Fill-input input {
+                width: 120px;
+            }       
+            
+        }
+        @media screen and (max-width: 360px) 
+        {
+            .section3 .Fill-input button {
+                height: 30px;
+                font-size: 10px;
+            }
+            
+        }  
+        
